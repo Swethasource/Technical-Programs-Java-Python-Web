@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #263248; }
+.navbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 5%; background: #243047; }
+.navbar a { color: white; text-decoration: none; }
+.brand { font-size: 1.3rem; font-weight: bold; }
+.links { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+.links a:hover { text-decoration: underline; }
+main { padding: 3rem 5%; }
+@media (max-width: 520px) { .navbar { align-items: flex-start; flex-direction: column; } .links { gap: .7rem; } }
